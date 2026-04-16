@@ -9,7 +9,7 @@ mkdir public
 node server.js
 ```
 
-### Эндпоинты
+## Эндпоинты
 | Метод | Путь | Описание |
 |-------|------|----------|
 | GET | `/` | Главная страница |
@@ -18,14 +18,14 @@ node server.js
 | POST | `/users` | Добавить пользователя |
 
 
-### Использовано
+## Использовано
 * Fastify
 * Pug
 * @fastify/static
 * @fastify/view
 * @fastify/formbody
 
-### Доступно
+## Доступно
 http://localhost:3000 - главная страница 
 
 http://localhost:3000/users - список пользователей 
