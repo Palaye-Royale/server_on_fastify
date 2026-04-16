@@ -1,7 +1,6 @@
 {
   "name": "server_on_fastify",
   "version": "1.0.0",
-  "description": "",
   "main": "server.js",
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1",
@@ -11,7 +10,19 @@
   "author": "",
   "license": "ISC",
   "dependencies": {
-    "@fastify/static": "^9.0.0",
-    "fastify": "^5.8.2"
-  }
+    "@fastify/formbody": "^8.0.2",
+    "@fastify/static": "^9.1.1",
+    "@fastify/view": "^11.1.1",
+    "fastify": "^5.8.5",
+    "pug": "^3.0.4"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Palaye-Royale/server_on_fastify.git"
+  },
+  "bugs": {
+    "url": "https://github.com/Palaye-Royale/server_on_fastify/issues"
+  },
+  "homepage": "https://github.com/Palaye-Royale/server_on_fastify#readme",
+  "description": ""
 }

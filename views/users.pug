@@ -1,0 +1,49 @@
+doctype html
+html
+  head
+    title Список пользователей
+    style.
+      body {
+        font-family: Arial, sans-serif;
+        max-width: 800px;
+        margin: 50px auto;
+        padding: 20px;
+      }
+      .card {
+        border: 1px solid #ddd;
+        border-radius: 8px;
+        padding: 15px;
+        margin-bottom: 15px;
+        background-color: #f9f9f9;
+      }
+      .card h3 {
+        margin: 0 0 10px 0;
+        color: #333;
+      }
+      .card p {
+        margin: 5px 0;
+        color: #666;
+      }
+      a {
+        display: inline-block;
+        margin-top: 20px;
+        padding: 10px 15px;
+        background-color: #4CAF50;
+        color: white;
+        text-decoration: none;
+        border-radius: 5px;
+      }
+  
+  body
+    h1 Список пользователей
+    
+    if users.length === 0
+      p Пока нет пользователей
+    else
+      each user in users
+        .card
+          h3 #{user.name}
+          p Email: #{user.email}
+          p ID: #{user.id}
+    
+    a(href="/users/create") + Создать пользователя

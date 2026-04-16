@@ -1,0 +1,50 @@
+doctype html
+html
+  head
+    title Главная страница
+    style.
+      body {
+        font-family: Arial, sans-serif;
+        max-width: 800px;
+        margin: 50px auto;
+        padding: 20px;
+        text-align: center;
+      }
+      h1 {
+        color: #333;
+        margin-bottom: 30px;
+      }
+      .buttons {
+        display: flex;
+        gap: 20px;
+        justify-content: center;
+        flex-wrap: wrap;
+      }
+      .btn {
+        display: inline-block;
+        padding: 15px 30px;
+        font-size: 18px;
+        color: white;
+        text-decoration: none;
+        border-radius: 8px;
+        transition: background-color 0.3s;
+      }
+      .btn-users {
+        background-color: #4CAF50;
+      }
+      .btn-users:hover {
+        background-color: #45a049;
+      }
+      .btn-create {
+        background-color: #008CBA;
+      }
+      .btn-create:hover {
+        background-color: #005f6b;
+      }
+  
+  body
+    h1 Привет!
+    
+    .buttons
+      a.btn.btn-users(href="/users") Перейти к списоку пользователей
+      a.btn.btn-create(href="/users/create") Перейти к форме создания пользователя
