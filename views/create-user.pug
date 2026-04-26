@@ -22,7 +22,6 @@ html
         display: block;
         margin-bottom: 5px;
         font-weight: bold;
-        color: #333;
       }
       input {
         width: 100%;
@@ -30,11 +29,6 @@ html
         border: 1px solid #ddd;
         border-radius: 5px;
         box-sizing: border-box;
-        font-family: Arial, sans-serif;
-      }
-      input:focus {
-        outline: none;
-        border-color: #4CAF50;
       }
       button {
         padding: 10px 20px;
@@ -43,22 +37,11 @@ html
         border: none;
         border-radius: 5px;
         cursor: pointer;
-        font-size: 16px;
-      }
-      button:hover {
-        background-color: #45a049;
       }
       .back-link {
         display: inline-block;
         margin-top: 20px;
-        padding: 10px 15px;
-        background-color: #666;
-        color: white;
-        text-decoration: none;
-        border-radius: 5px;
-      }
-      .back-link:hover {
-        background-color: #555;
+        color: #666;
       }
   
   body
@@ -67,13 +50,14 @@ html
     .form-container
       form(action="/users", method="POST")
         .form-group
-          label(for="name") Имя:
-          input(type="text", id="name", name="name", required, placeholder="Введите имя")
+          label Имя:
+          input(type="text", name="name", required)
         
         .form-group
-          label(for="email") Email:
-          input(type="email", id="email", name="email", required, placeholder="Введите email")
+          label Email:
+          input(type="email", name="email", required)
         
-        button(type="submit") Сохранить пользователя
+        button(type="submit") Сохранить
     
+    br
     a.back-link(href="/users") ← Назад

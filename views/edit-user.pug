@@ -1,0 +1,70 @@
+doctype html
+html
+  head
+    title Редактировать данные пользователя
+    style.
+      body {
+        font-family: Arial, sans-serif;
+        max-width: 800px;
+        margin: 50px auto;
+        padding: 20px;
+      }
+      .form-container {
+        border: 1px solid #ddd;
+        border-radius: 8px;
+        padding: 25px;
+        background-color: #f9f9f9;
+      }
+      .form-group {
+        margin-bottom: 20px;
+      }
+      label {
+        display: block;
+        margin-bottom: 5px;
+        font-weight: bold;
+        color: #333;
+      }
+      input {
+        width: 100%;
+        padding: 10px;
+        border: 1px solid #ddd;
+        border-radius: 5px;
+        box-sizing: border-box;
+      }
+      button {
+        padding: 10px 20px;
+        background-color: #4CAF50;
+        color: white;
+        border: none;
+        border-radius: 5px;
+        cursor: pointer;
+      }
+      button:hover {
+        background-color: #45a049;
+      }
+      .back-link {
+        display: inline-block;
+        margin-top: 20px;
+        padding: 10px 15px;
+        background-color: #666;
+        color: white;
+        text-decoration: none;
+        border-radius: 5px;
+      }
+  
+  body
+    h1 Редактировать данные пользователя
+    
+    .form-container
+      form(action=`/users/${user.id}`, method="POST")
+        .form-group
+          label(for="name") Имя:
+          input(type="text", id="name", name="name", value=user.name, required)
+        
+        .form-group
+          label(for="email") Email:
+          input(type="email", id="email", name="email", value=user.email, required)
+        
+        button(type="submit") Сохранить
+    
+    a.back-link(href="/users") ← Назад

@@ -24,7 +24,27 @@ html
         margin: 5px 0;
         color: #666;
       }
-      a {
+      .actions {
+        margin-top: 10px;
+      }
+      .edit-btn {
+        background-color: #008CBA;
+        color: white;
+        padding: 5px 10px;
+        text-decoration: none;
+        border-radius: 3px;
+        display: inline-block;
+        margin-right: 10px;
+      }
+      .delete-btn {
+        background-color: #f44336;
+        color: white;
+        padding: 5px 10px;
+        border: none;
+        border-radius: 3px;
+        cursor: pointer;
+      }
+      .create-btn {
         display: inline-block;
         margin-top: 20px;
         padding: 10px 15px;
@@ -45,5 +65,9 @@ html
           h3 #{user.name}
           p Email: #{user.email}
           p ID: #{user.id}
+          .actions
+            a.edit-btn(href=`/users/${user.id}/edit`) Редактировать
+            form(action=`/users/${user.id}/delete`, method="POST", style="display: inline-block")
+              button.delete-btn(type="submit", onclick="return confirm('Удалить пользователя?')") Удалить
     
-    a(href="/users/create") + Создать пользователя
+    a.create-btn(href="/users/create") + Создать пользователя
